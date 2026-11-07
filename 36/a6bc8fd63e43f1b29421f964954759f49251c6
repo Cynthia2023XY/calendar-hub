@@ -1,0 +1,36 @@
+README.zh-CN.md
+  s_32601c43d4e67a::t_025e312d79449f 161-166
+src/ui/noteInteractions.spec.ts
+  s_32601c43d4e67a::t_a677fa16ee4b5a 1-108
+src/listView.ts
+  s_32601c43d4e67a::t_55146298025708 73
+src/view.ts
+  s_32601c43d4e67a::t_025e312d79449f 215,226
+src/ui/ListPanel.svelte
+  s_32601c43d4e67a::t_55146298025708 24-27,213
+  s_32601c43d4e67a::t_025e312d79449f 4-5
+  s_32601c43d4e67a::t_945e6ae1fa7977 6
+src/ui/noteInteractions.ts
+  s_32601c43d4e67a::t_e5d36e9456dfae 1-100,102-104,106-114
+  s_32601c43d4e67a::t_55146298025708 101,105
+src/ui/Calendar.svelte
+  s_32601c43d4e67a::t_025e312d79449f 5-7,233
+  s_32601c43d4e67a::t_55146298025708 27-29
+  s_32601c43d4e67a::t_d0baffcd7854c9 30
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "36a6bc8fd63e43f1b29421f964954759f49251c6",
+  "prompts": {},
+  "sessions": {
+    "s_32601c43d4e67a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b575-8bd8-7b91-99a1-7c509f9d2fd0",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "dingxinyi.2 <dingxinyi.2@jd.com>"
+    }
+  }
+}

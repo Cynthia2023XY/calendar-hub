@@ -70,6 +70,7 @@ export default class ListView extends ItemView {
     this.panel = new ListPanel({
       target: this.contentEl,
       props: {
+        app: this.app,
         onOpenNote: this.openNote,
         onUpdateSettings: (
           changeOpts: (settings: ISettings) => Partial<ISettings>

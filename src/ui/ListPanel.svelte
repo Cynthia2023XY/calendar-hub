@@ -1,7 +1,9 @@
 <svelte:options immutable />
 
 <script lang="ts">
-  import type { TFile } from "obsidian";
+  import type { App, TFile } from "obsidian";
+  import { noteInteractions } from "./noteInteractions";
+
 
   import type { FolderRule } from "src/io/folderRules";
   import {
@@ -18,6 +20,10 @@
   } from "./listViewModel";
   import { buildListModel, getListKeysForDate } from "./listViewModel";
   import { dailyNotesByDate, settings } from "./stores";
+
+
+  /** 当前视图所属宿主，用于原生文件拖拽和链接生成 */
+  export let app: App;
 
   export let onOpenNote: (file: TFile, inNewSplit: boolean) => Promise<void>;
   export let onUpdateSettings: (
@@ -204,6 +210,7 @@
                   {#each day.files as note (note.path)}
                     <button
                       class="calendar-list-note"
+                      use:noteInteractions={{ app, file: note }}
                       type="button"
                       title={note.path}
                       on:click={(event) => handleOpenNote(event, note)}

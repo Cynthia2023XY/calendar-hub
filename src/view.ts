@@ -212,6 +212,7 @@ export default class CalendarView extends ItemView {
       this.listPanel = new ListPanel({
         target: this.contentEl,
         props: {
+          app: this.app,
           onOpenNote: this.openDailyNoteFile,
           onUpdateSettings: (
             changeOpts: (settings: ISettings) => Partial<ISettings>
@@ -222,6 +223,7 @@ export default class CalendarView extends ItemView {
       this.calendar = new Calendar({
         target: this.contentEl,
         props: {
+          app: this.app,
           onClickDay: this.openOrCreateDailyNote,
           onClickWeek: this.onClickWeek,
           onCreateDayNote: this.createDayNote,

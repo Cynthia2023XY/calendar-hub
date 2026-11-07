@@ -2,7 +2,9 @@
 
 <script lang="ts">
   import type { Moment } from "../obsidian-moment";
-  import type { TFile } from "obsidian";
+  import type { App, TFile } from "obsidian";
+  import { noteInteractions } from "./noteInteractions";
+
   import {
     Calendar as CalendarBase,
     configureGlobalMomentLocale,
@@ -21,6 +23,10 @@
     weeklyNotes,
     weeklyNotesByDate,
   } from "./stores";
+
+
+  /** 当前视图所属宿主，用于原生文件拖拽和链接生成 */
+  export let app: App;
 
   let today: Moment = null;
   let selectedDate: Moment = null;
@@ -224,6 +230,7 @@
           <li>
             <button
               class="calendar-note-list-item"
+              use:noteInteractions={{ app, file: note }}
               type="button"
               title={note.path}
               on:click={(event) => handleOpenDayNote(event, note)}
